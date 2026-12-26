@@ -1,6 +1,10 @@
+<img src="./assets/typing-header.svg" width="100%" alt="Sayan Ghosh — Vibe coder · Bot developer — Building Runeth, BomBom & AI automation" />
+
 <img src="./assets/split-poster.png" width="100%" alt="SAYAN — bio left: vibe coder, bot developer, ASCII rose broken petals, Jaun-inspired original neon line. Right: dark ASCII robot with flower." />
 
 <img src="./assets/bento-dashboard.png" width="100%" alt="Builder dashboard — Now Building Runeth, activity, projects 01 Runeth 02 BomBom 03 AI Automation, 84 contributions, toolbox" />
+
+<img src="./profile-3d-contrib/profile-night-green.svg" width="100%" alt="Sayan's GitHub contribution calendar in 3D, night green theme" />
 
 <img src="./assets/poster/03-stack.png" width="100%" alt="Sayan tech stack" />
 
