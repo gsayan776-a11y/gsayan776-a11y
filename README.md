@@ -1,5 +1,7 @@
 <img src="./assets/split-poster.png" width="100%" alt="SAYAN — bio left: vibe coder, bot developer, ASCII rose broken petals, Jaun-inspired original neon line. Right: dark ASCII robot with flower." />
 
+<img src="./assets/bento-dashboard.png" width="100%" alt="Builder dashboard — Now Building Runeth, activity, projects 01 Runeth 02 BomBom 03 AI Automation, 84 contributions, toolbox" />
+
 <img src="./assets/poster/03-stack.png" width="100%" alt="Sayan tech stack" />
 
 <img src="./assets/poster/04-projects.png" width="100%" alt="Currently building: Runeth, AI automation, BomBom, Predictive OS" />
