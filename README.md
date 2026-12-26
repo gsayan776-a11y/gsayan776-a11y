@@ -1,79 +1,23 @@
 <div align="center">
-  <img src="./assets/banner.png" width="100%" alt="Sayan" />
-  <h1>SAYAN</h1>
-  <p><b>vibe coder · bot developer · game builder</b></p>
-  <p>discovery-driven. automation-obsessed. always shipping.</p>
-  <p>
-    <img src="https://komarev.com/ghpvc/?username=gsayan776-a11y&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-    <a href="https://github.com/gsayan776-a11y?tab=followers"><img src="https://img.shields.io/github/followers/gsayan776-a11y?label=Followers&style=social" alt="GitHub followers" /></a>
-    <a href="https://github.com/gsayan776-a11y?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-181717?style=flat&logo=github&logoColor=white" alt="Explore repositories" /></a>
-    <img src="https://img.shields.io/badge/Dark%20mode-always-000000?style=flat&logo=github&logoColor=white" alt="Dark mode always" />
-  </p>
+<img src="./assets/poster/01-hero.png" width="100%" alt="Sayan — broken, still blooming. Vibe coder, bot developer, game builder." />
+<img src="./assets/poster/02-about-ascii.png" width="100%" alt="About Sayan, with generated ASCII robot poster" />
+<img src="./assets/poster/03-stack.png" width="100%" alt="Sayan tech stack" />
+<img src="./assets/poster/04-projects.png" width="100%" alt="Currently building: Runeth, AI automation, BomBom, Predictive OS" />
+<img src="./assets/poster/05-principles.png" width="100%" alt="Principles: output over noise, systems over effort, aesthetic is a feature" />
+
+<img src="https://komarev.com/ghpvc/?username=gsayan776-a11y&style=flat-square&color=000000&label=PROFILE+VIEWS" alt="Profile views" />
+
+[![GitHub](https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gsayan776-a11y)
+[![YouTube](https://img.shields.io/badge/YOUTUBE-000000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@bombom-h2t)
+
+<img src="https://github-profile-trophy.vercel.app/?username=gsayan776-a11y&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&column=7" alt="GitHub trophies" />
+
+<img src="https://github-readme-stats.vercel.app/api?username=gsayan776-a11y&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=ffffff&icon_color=ffffff&text_color=c9d1d9" alt="GitHub stats" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gsayan776-a11y&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9" alt="Top languages" height="165" />
+
+<img src="https://streak-stats.demolab.com/?user=gsayan776-a11y&theme=dark&hide_border=true&background=0d1117&ring=ffffff&fire=ffffff&currStreakLabel=ffffff" alt="GitHub streak" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=gsayan776-a11y&theme=github-compact&hide_border=true&bg_color=0d1117&color=ffffff&line=ffffff&point=ffffff" alt="Contribution activity graph" width="100%" />
+
+<sub>dark mode always. build · automate · ship.</sub>
 </div>
-
----
-
-## about me
-
-I build things that run while I sleep. Vibe coder, bots, games, AI automation, sharp smooth alive.
-
-- Building interactive bots and original creature games
-- Automating repetitive workflows with AI systems
-- Creating video and decision-support tools
-- Focused on fast experiments, useful products and clean pixel UI
-
-## currently building
-
-- **Runeth** — original Discord creature game
-- **AI automation systems**
-- **BomBom** — Hindi Shorts system
-- **Predictive decision tools**
-
-## what I make
-
-Discord bots · creature games · AI agents · automation · video systems · pixel UI
-
-## featured projects
-
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [**Runeth**](https://github.com/gsayan776-a11y/Runeth) | Original Discord creature game | Python |
-| [**BomBom**](https://github.com/gsayan776-a11y/BomBom) | Hindi Shorts system | Python |
-| [**AI Automation**](https://github.com/gsayan776-a11y/ai-automation) | AI-powered automation systems | Python |
-| [**Decision Engine**](https://github.com/gsayan776-a11y/decision-engine) | Predictive decision tools | Python |
-| [**Portfolio**](https://github.com/gsayan776-a11y/portfolio) | Personal portfolio site | JavaScript |
-| [**Game UI**](https://github.com/gsayan776-a11y/game-ui) | Pixel-style game interface | TypeScript |
-
-## tech stack
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</p>
-
-## github stats
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=gsayan776-a11y&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Sayan's GitHub stats" />
-
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=gsayan776-a11y&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub streak stats" />
-</div>
-
-## connect
-
-<p align="center">
-  <a href="https://github.com/gsayan776-a11y"><img src="https://img.shields.io/badge/GitHub-gsayan776--a11y-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
-</p>
-
----
-
-<div align="center"><sub>dark mode always. build · automate · ship.</sub></div>
