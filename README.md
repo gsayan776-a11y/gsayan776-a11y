@@ -1,4 +1,4 @@
-<img src="./assets/split-poster.svg" width="100%" alt="SAYAN — bio left: vibe coder, bot developer, ASCII rose broken petals, Jaun-inspired original neon line. Right: dark ASCII robot with flower." />
+<img src="./assets/split-poster.png" width="100%" alt="SAYAN — bio left: vibe coder, bot developer, ASCII rose broken petals, Jaun-inspired original neon line. Right: dark ASCII robot with flower." />
 
 <img src="./assets/poster/03-stack.png" width="100%" alt="Sayan tech stack" />
 
