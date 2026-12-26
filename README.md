@@ -1,9 +1,9 @@
 <div align="center">
-<img src="./assets/poster/01-hero.png" width="100%" alt="Sayan — broken, still blooming. Vibe coder, bot developer, game builder." />
-<img src="./assets/poster/02-about-ascii.png" width="100%" alt="About Sayan, with generated ASCII robot poster" />
+<img src="./assets/poster/01-hero.png" width="100%" alt="SAYAN — full ASCII broken robot with flower and broken petals. Vibe coder, bot developer, game builder." />
+<img src="./assets/poster/02-about-ascii.png" width="100%" alt="About Sayan — bio with realistic ASCII rose, broken petals and a bold neon Jaun-inspired original line" />
 <img src="./assets/poster/03-stack.png" width="100%" alt="Sayan tech stack" />
 <img src="./assets/poster/04-projects.png" width="100%" alt="Currently building: Runeth, AI automation, BomBom, Predictive OS" />
-<img src="./assets/poster/05-principles.png" width="100%" alt="Principles: output over noise, systems over effort, aesthetic is a feature" />
+<img src="./assets/poster/05-principles.png" width="100%" alt="Still blooming — principles with broken petals: output over noise, systems over effort, aesthetic is a feature" />
 
 <img src="https://komarev.com/ghpvc/?username=gsayan776-a11y&style=flat-square&color=000000&label=PROFILE+VIEWS" alt="Profile views" />
 
