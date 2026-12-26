@@ -1,6 +1,6 @@
 <img src="./assets/aura-banner.svg" width="100%" alt="SAYAN being written in blood over a dark animated aura, drips pooling below — Vibe coder, Bot developer" />
 
-<img src="./assets/typing-header.svg" width="100%" alt="SAYAN — Vibe coder · Bot developer — Building Runeth, BomBom & AI automation" />
+<img src="https://raw.githubusercontent.com/gsayan776-a11y/gsayan776-a11y/main/assets/typing-header.svg?v=2" width="100%" alt="SAYAN — Vibe coder · Bot developer — Building Runeth, BomBom & AI automation" />
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
